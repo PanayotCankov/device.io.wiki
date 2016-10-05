@@ -6,3 +6,4 @@ https://github.com/openstf/adbkit
 https://events.linuxfoundation.org/images/stories/pdf/lf_abs12_kobayashi.pdf
 https://www.theiphonewiki.com/wiki/Usbmux
 https://github.com/samdmarshall/SDMMobileDevice/blob/763fa8d5a3b72eea86bf854894f8c8bcf5676877/Framework/MobileDevice/Error/SDMMD_Error.h
+irelay - https://www.npmjs.com/package/usbmux
