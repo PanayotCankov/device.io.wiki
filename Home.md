@@ -12,3 +12,7 @@ irelay - https://www.npmjs.com/package/usbmux
 idk license:
 https://www.theiphonewiki.com/wiki/Usbmux
 http://www.libimobiledevice.org/docs/html/files.html
+
+Pair records are saved here:
+https://support.accessdata.com/hc/en-us/articles/204118485-What-is-a-pairing-record-and-where-are-they-stored-
+When device "Trust host" is tapped.
